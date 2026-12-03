@@ -19,7 +19,7 @@ transport = { workspace = true, optional = true }
 xcore = { workspace = true }
 # The one real engine. Bundled: the SQLite amalgamation is compiled into the
 # crate, so a node needs no SQLite installed beside it.
-rusqlite = { version = "0.41", features = ["bundled"], optional = true }
+rusqlite = { version = "0.43", features = ["bundled"], optional = true }
 # A filesystem path as the path of a URI, written once for the estate.
 net = { workspace = true, optional = true }
 
