@@ -1,6 +1,6 @@
 # xmip-core-transport-sqlite
 
-SQLite transport: a database file as a queue — a send inserts a row, a receive reads the oldest unclaimed rows and marks each one claimed once its receive cycle accepted it, and the row is the claim. A technology of [xmip-core-transport](https://github.com/IlleNilsson/xmip-core-transport).
+SQLite transport: a database file as a queue — a send inserts a row, a receive reads the oldest unclaimed rows and marks each one claimed once its receive cycle accepted it, and the row is the claim. A technology of [xmip-core-transport](https://github.com/xmip-io/xmip-core-transport).
 
 ## Acknowledgement
 
@@ -13,4 +13,4 @@ What a Location of this technology is configured with is two `const`s in its `de
 ## Verification
 
 The included workflow is manual-only and calls the versioned shared workflow at
-`IlleNilsson/.github@v1`.
+`xmip-io/.github@v1`.
